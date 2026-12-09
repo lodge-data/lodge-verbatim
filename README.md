@@ -1,5 +1,10 @@
 # lodge-verbatim
 
+[![PyPI](https://img.shields.io/pypi/v/lodge-verbatim)](https://pypi.org/project/lodge-verbatim/)
+[![Python](https://img.shields.io/pypi/pyversions/lodge-verbatim)](https://pypi.org/project/lodge-verbatim/)
+[![ci](https://github.com/lodge-data/lodge-verbatim/actions/workflows/ci.yml/badge.svg)](https://github.com/lodge-data/lodge-verbatim/actions/workflows/ci.yml)
+[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 Check that a quote appears verbatim in its source text, and get the exact
 source offsets back.
 
@@ -132,6 +137,17 @@ pytest
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## From Lodge
+
+`lodge-verbatim` is maintained by [Lodge](https://lodgelabs.ai), which
+runs it in production. Lodge's other open-source pieces:
+
+- [`lodge-egress`](https://github.com/lodge-data/lodge-egress): SSRF-safe outbound HTTP
+- [`lodge-mutation-gate`](https://github.com/lodge-data/lodge-mutation-gate): fail a PR whose new guard lines no test covers
+- [`lodge-linkage`](https://github.com/lodge-data/lodge-linkage): Fellegi-Sunter record linkage with an undecided band
+- [`gpu-graph`](https://github.com/lodge-data/gpu-graph): million-node graphs in the browser,
+  live in the [quantum exposure map](https://quantum.lodgelabs.ai)
 
 ## License
 
